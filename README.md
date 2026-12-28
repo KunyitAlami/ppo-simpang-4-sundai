@@ -16,7 +16,7 @@ Rata-rata dari 5 seed simulasi (1, 7, 16, 23, 39).
 
 | Metode                                                                               | Waktu tunggu (s) | Antrean (kendaraan) | Rata-rata tunggu maksimum (s) |
 | ------------------------------------------------------------------------------------ | ---------------- | ------------------- | ----------------------------- |
-| PPO `fase`                                                                           | _10,26_          | _4,15_              | _80_                          |
+| **PPO `fase` (Pemenang)**                                                            | **10,26**        | **4,15**            | **80**                        |
 | PPO `fase_durasi`                                                                    | 10,64            | 4,31                | 96                            |
 | PPO `durasi`                                                                         | 12,95            | 5,23                | 147                           |
 | Fixed-time 5 s (tambahan untuk menyesuaikan ke perpindahan fase agen setiap 5 detik) | 16,50            | 6,66                | 260                           |
