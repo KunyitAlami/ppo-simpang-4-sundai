@@ -1,0 +1,5 @@
+metode,rata_waktu_tunggu_mean,rata_waktu_tunggu_std,maks_waktu_tunggu_mean,maks_waktu_tunggu_std,rata_antrean_mean,rata_antrean_std,maks_antrean_mean,maks_antrean_std,rata_jumlah_henti_mean,rata_jumlah_henti_std,throughput_mean,throughput_std,belum_masuk_mean,belum_masuk_std
+fixed_time,32.61,0.52,180.8,57.83,13.1,0.21,33,0.71,0.96,0.01,1425,0.0,0,0.0
+fase,10.26,0.17,79.8,6.57,4.15,0.06,13.4,0.55,0.77,0.01,1438,0.71,0,0.0
+fase_durasi,10.64,0.08,95.8,13.41,4.31,0.03,13.8,1.3,0.78,0.02,1436.8,0.45,0,0.0
+durasi,12.95,0.3,147.2,19.25,5.23,0.12,16.6,0.89,0.79,0.01,1434.2,3.49,0,0.0

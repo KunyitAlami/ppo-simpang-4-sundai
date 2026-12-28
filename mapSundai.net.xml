@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-24T17:16:28.589638+08:00 by Eclipse SUMO netedit 1.27.0
+<neteditConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/neteditConfiguration.xsd">
+
+    <input>
+        <sumocfg-file value="D:\GHANI\Karir\Simpang 4 Sundai\mapSundai.sumocfg"/>
+        <sumo-net-file value="D:\GHANI\Karir\Simpang 4 Sundai\mapSundai.net.xml"/>
+    </input>
+
+    <output>
+        <output-file value="D:\GHANI\Karir\Simpang 4 Sundai\mapSundai.net.xml"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.avoid-overlap value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="1"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+</neteditConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" lefthand="true" limitTurnSpeed="5.50" avoidOverlap="0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="-233636.65,365427.61" convBoundary="189.87,406.69,373.78,584.45" origBoundary="114.601468,-3.315145,114.609186,-3.296368" projParameter="+proj=utm +zone=50 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"/>
+
+    <type id="highway.primary" priority="12" numLanes="2" speed="27.78" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" oneway="0"/>
+    <type id="highway.secondary" priority="11" numLanes="1" speed="27.78" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" oneway="0"/>
+    <type id="highway.tertiary" priority="10" numLanes="1" speed="22.22" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" oneway="0"/>
+
+    <edge id=":persimpangan4Sundai_0" function="internal">
+        <lane id=":persimpangan4Sundai_0_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="7.05" length="11.78" width="6.00" shape="264.80,482.74 261.96,484.53 259.44,484.79 257.24,483.53 255.37,480.75"/>
+    </edge>
+    <edge id=":persimpangan4Sundai_1" function="internal">
+        <lane id=":persimpangan4Sundai_1_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="27.78" length="25.57" width="6.00" shape="264.80,482.74 260.85,486.42 255.64,491.65 250.55,497.00 246.95,501.02"/>
+    </edge>
+    <edge id=":persimpangan4Sundai_2" function="internal">
+        <lane id=":persimpangan4Sundai_2_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="11.76" length="24.85" width="6.00" shape="264.80,482.74 261.45,487.30 259.55,493.42 259.30,500.02 260.86,506.00"/>
+    </edge>
+    <edge id=":persimpangan4Sundai_3" function="internal">
+        <lane id=":persimpangan4Sundai_3_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="10.04" length="17.67" width="6.00" shape="266.27,503.41 264.63,498.66 264.49,494.39 265.84,490.61 268.69,487.31"/>
+    </edge>
+    <edge id=":persimpangan4Sundai_4" function="internal">
+        <lane id=":persimpangan4Sundai_4_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="25.00" length="25.14" width="6.00" shape="266.27,503.41 255.37,480.75"/>
+    </edge>
+    <edge id=":persimpangan4Sundai_5" function="internal">
+        <lane id=":persimpangan4Sundai_5_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="9.42" length="25.45" width="6.00" shape="266.27,503.41 262.14,497.15 257.54,494.67 252.48,495.96 246.95,501.02"/>
+    </edge>
+    <edge id=":persimpangan4Sundai_6" function="internal">
+        <lane id=":persimpangan4Sundai_6_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="6.85" length="12.24" width="6.00" shape="251.57,504.85 254.23,502.42 256.66,501.79 258.87,502.99 260.86,506.00"/>
+    </edge>
+    <edge id=":persimpangan4Sundai_7" function="internal">
+        <lane id=":persimpangan4Sundai_7_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="27.78" length="24.53" width="6.00" shape="251.57,504.85 255.05,500.94 259.90,495.85 264.86,490.87 268.69,487.31"/>
+    </edge>
+    <edge id=":persimpangan4Sundai_8" function="internal">
+        <lane id=":persimpangan4Sundai_8_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="12.90" length="25.32" width="6.00" shape="251.57,504.85 254.64,499.47 256.42,492.90 256.72,486.29 255.37,480.75"/>
+    </edge>
+    <edge id=":persimpangan4Sundai_9" function="internal">
+        <lane id=":persimpangan4Sundai_9_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="11.27" length="19.01" width="6.00" shape="249.97,483.36 251.38,487.79 251.35,492.20 249.87,496.62 246.95,501.02"/>
+    </edge>
+    <edge id=":persimpangan4Sundai_10" function="internal">
+        <lane id=":persimpangan4Sundai_10_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="25.00" length="25.12" width="6.00" shape="249.97,483.36 260.86,506.00"/>
+    </edge>
+    <edge id=":persimpangan4Sundai_11" function="internal">
+        <lane id=":persimpangan4Sundai_11_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="9.51" length="23.38" width="6.00" shape="249.97,483.36 253.69,488.89 258.05,491.39 263.05,490.86 268.69,487.31"/>
+    </edge>
+
+    <edge id="suldamKayuTangiKeluar" from="6761790549" to="persimpangan4Sundai" priority="12" type="highway.primary" length="260.00" shape="189.87,580.35 247.93,504.54 257.79,492.64">
+        <lane id="suldamKayuTangiKeluar_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="27.78" length="260.00" width="6.00" shape="192.25,582.17 250.28,506.41 251.57,504.85"/>
+    </edge>
+    <edge id="sundaiKeluar" from="6868187762" to="persimpangan4Sundai" priority="10" type="highway.tertiary" length="260.00" shape="309.01,584.45 264.99,507.67 257.79,492.64">
+        <lane id="sundaiKeluar_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="22.22" length="260.00" width="6.00" shape="311.61,582.96 267.65,506.27 266.27,503.41"/>
+    </edge>
+    <edge id="banuaAnyarMasuk" from="persimpangan4Sundai" to="6741934933" priority="12" type="highway.primary" length="260.00" shape="257.79,492.64 269.44,482.73 346.01,430.16 358.64,421.92 373.78,411.60">
+        <lane id="banuaAnyarMasuk_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="27.78" length="260.00" width="6.00" shape="268.69,487.31 271.27,485.12 347.68,432.65 360.30,424.42 375.47,414.08"/>
+    </edge>
+    <edge id="suldamKeluar" from="7301447072" to="persimpangan4Sundai" priority="11" type="highway.secondary" length="260.00" shape="213.29,406.69 251.11,478.84 257.79,492.64">
+        <lane id="suldamKeluar_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="27.78" length="260.00" width="6.00" shape="210.63,408.08 248.43,480.19 249.97,483.36"/>
+    </edge>
+    <edge id="suldamKayuTangiMasuk" from="persimpangan4Sundai" to="6761790549" priority="12" type="highway.primary" length="260.00" shape="257.79,492.64 247.93,504.54 189.87,580.35">
+        <lane id="suldamKayuTangiMasuk_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="27.78" length="260.00" width="6.00" shape="246.95,501.02 245.58,502.67 187.49,578.53"/>
+    </edge>
+    <edge id="sundaiMasuk" from="persimpangan4Sundai" to="6868187762" priority="10" type="highway.tertiary" length="260.00" shape="257.79,492.64 264.99,507.67 309.01,584.45">
+        <lane id="sundaiMasuk_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="22.22" length="260.00" width="6.00" shape="260.86,506.00 262.33,509.07 306.41,585.94"/>
+    </edge>
+    <edge id="banuaAnyarKeluar" from="6741934933" to="persimpangan4Sundai" priority="12" type="highway.primary" length="260.00" shape="373.78,411.60 358.64,421.92 346.01,430.16 269.44,482.73 257.79,492.64">
+        <lane id="banuaAnyarKeluar_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="27.78" length="260.00" width="6.00" shape="372.09,409.12 356.98,419.42 344.34,427.67 267.61,480.34 264.80,482.74"/>
+    </edge>
+    <edge id="suldamMasuk" from="persimpangan4Sundai" to="7301447072" priority="11" type="highway.secondary" length="260.00" shape="257.79,492.64 251.11,478.84 213.29,406.69">
+        <lane id="suldamMasuk_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="27.78" length="260.00" width="6.00" shape="255.37,480.75 253.79,477.49 215.95,405.30"/>
+    </edge>
+
+    <tlLogic id="simpang4Sundai" type="static" programID="0" offset="0">
+        <phase duration="1"  state="grrrgrrrgrrrgrrr"/>
+        <phase duration="2"  state="gyyygrrrgrrrgrrr"/>
+        <phase duration="30" state="gGGGgrrrgrrrgrrr"/>
+        <phase duration="2"  state="gyyygrrrgrrrgrrr"/>
+        <phase duration="1"  state="grrrgrrrgrrrgrrr"/>
+        <phase duration="2"  state="grrrgrrrgrrrgyyy"/>
+        <phase duration="30" state="grrrgrrrgrrrgGGG"/>
+        <phase duration="2"  state="grrrgrrrgrrrgyyy"/>
+        <phase duration="1"  state="grrrgrrrgrrrgrrr"/>
+        <phase duration="2"  state="grrrgrrrgyyygrrr"/>
+        <phase duration="30" state="grrrgrrrgGGGgrrr"/>
+        <phase duration="2"  state="grrrgrrrgyyygrrr"/>
+        <phase duration="1"  state="grrrgrrrgrrrgrrr"/>
+        <phase duration="2"  state="grrrgyyygrrrgrrr"/>
+        <phase duration="30" state="grrrgGGGgrrrgrrr"/>
+        <phase duration="2"  state="grrrgyyygrrrgrrr"/>
+    </tlLogic>
+
+    <junction id="persimpangan4Sundai" type="traffic_light" x="257.79" y="492.64" incLanes="banuaAnyarKeluar_0 sundaiKeluar_0 suldamKayuTangiKeluar_0 suldamKeluar_0" intLanes=":persimpangan4Sundai_0_0 :persimpangan4Sundai_1_0 :persimpangan4Sundai_2_0 :persimpangan4Sundai_3_0 :persimpangan4Sundai_4_0 :persimpangan4Sundai_5_0 :persimpangan4Sundai_6_0 :persimpangan4Sundai_7_0 :persimpangan4Sundai_8_0 :persimpangan4Sundai_9_0 :persimpangan4Sundai_10_0 :persimpangan4Sundai_11_0" shape="262.86,480.45 270.63,489.59 269.08,491.22 268.03,493.04 267.50,495.03 267.48,497.21 267.97,499.57 268.98,502.11 258.16,507.29 256.91,505.63 256.22,505.36 255.49,505.46 254.70,505.93 253.88,506.77 244.64,499.11 246.40,496.67 247.63,494.25 248.33,491.84 248.50,489.44 248.15,487.05 247.27,484.67 258.07,479.44 259.37,481.16 260.14,481.50 260.97,481.49 261.88,481.14">
+        <request index="0"  response="000100010000" foes="000100010000" cont="0"/>
+        <request index="1"  response="000000000000" foes="111100110000" cont="0"/>
+        <request index="2"  response="000011000000" foes="110111110000" cont="0"/>
+        <request index="3"  response="100010000000" foes="100010000000" cont="0"/>
+        <request index="4"  response="000110000111" foes="100110000111" cont="0"/>
+        <request index="5"  response="111110000110" foes="111110000110" cont="0"/>
+        <request index="6"  response="010000000100" foes="010000000100" cont="0"/>
+        <request index="7"  response="000000000000" foes="110000111100" cont="0"/>
+        <request index="8"  response="000000000111" foes="110000110111" cont="0"/>
+        <request index="9"  response="000000100010" foes="000000100010" cont="0"/>
+        <request index="10" response="000111000110" foes="000111100110" cont="0"/>
+        <request index="11" response="000110011110" foes="000110111110" cont="0"/>
+    </junction>
+    <junction id="6741934933" type="dead_end" x="373.78" y="411.60" incLanes="banuaAnyarMasuk_0" intLanes="" shape="373.78,411.60 377.16,416.56 373.78,411.60"/>
+    <junction id="6761790549" type="dead_end" x="189.87" y="580.35" incLanes="suldamKayuTangiMasuk_0" intLanes="" shape="189.87,580.35 185.11,576.70 189.87,580.35"/>
+    <junction id="6868187762" type="dead_end" x="309.01" y="584.45" incLanes="sundaiMasuk_0" intLanes="" shape="309.01,584.45 303.80,587.43 309.01,584.45"/>
+    <junction id="7301447072" type="dead_end" x="213.29" y="406.69" incLanes="suldamMasuk_0" intLanes="" shape="213.29,406.69 218.60,403.90 213.29,406.69"/>
+
+    <connection from="suldamKayuTangiKeluar" to="sundaiMasuk" fromLane="0" toLane="0" via=":persimpangan4Sundai_6_0" tl="simpang4Sundai" linkIndex="8" dir="l" state="O"/>
+    <connection from="suldamKayuTangiKeluar" to="banuaAnyarMasuk" fromLane="0" toLane="0" via=":persimpangan4Sundai_7_0" tl="simpang4Sundai" linkIndex="9" dir="s" state="O"/>
+    <connection from="suldamKayuTangiKeluar" to="suldamMasuk" fromLane="0" toLane="0" via=":persimpangan4Sundai_8_0" tl="simpang4Sundai" linkIndex="10" dir="r" state="o"/>
+    <connection from="sundaiKeluar" to="banuaAnyarMasuk" fromLane="0" toLane="0" via=":persimpangan4Sundai_3_0" tl="simpang4Sundai" linkIndex="4" dir="l" state="o"/>
+    <connection from="sundaiKeluar" to="suldamMasuk" fromLane="0" toLane="0" via=":persimpangan4Sundai_4_0" tl="simpang4Sundai" linkIndex="5" dir="s" state="o"/>
+    <connection from="sundaiKeluar" to="suldamKayuTangiMasuk" fromLane="0" toLane="0" via=":persimpangan4Sundai_5_0" tl="simpang4Sundai" linkIndex="6" dir="r" state="o"/>
+    <connection from="suldamKeluar" to="suldamKayuTangiMasuk" fromLane="0" toLane="0" via=":persimpangan4Sundai_9_0" tl="simpang4Sundai" linkIndex="12" dir="l" state="o"/>
+    <connection from="suldamKeluar" to="sundaiMasuk" fromLane="0" toLane="0" via=":persimpangan4Sundai_10_0" tl="simpang4Sundai" linkIndex="13" dir="s" state="o"/>
+    <connection from="suldamKeluar" to="banuaAnyarMasuk" fromLane="0" toLane="0" via=":persimpangan4Sundai_11_0" tl="simpang4Sundai" linkIndex="14" dir="r" state="o"/>
+    <connection from="banuaAnyarKeluar" to="suldamMasuk" fromLane="0" toLane="0" via=":persimpangan4Sundai_0_0" tl="simpang4Sundai" linkIndex="0" dir="l" state="O"/>
+    <connection from="banuaAnyarKeluar" to="suldamKayuTangiMasuk" fromLane="0" toLane="0" via=":persimpangan4Sundai_1_0" tl="simpang4Sundai" linkIndex="1" dir="s" state="O"/>
+    <connection from="banuaAnyarKeluar" to="sundaiMasuk" fromLane="0" toLane="0" via=":persimpangan4Sundai_2_0" tl="simpang4Sundai" linkIndex="2" dir="r" state="o"/>
+
+    <connection from=":persimpangan4Sundai_0" to="suldamMasuk" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":persimpangan4Sundai_1" to="suldamKayuTangiMasuk" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":persimpangan4Sundai_2" to="sundaiMasuk" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":persimpangan4Sundai_3" to="banuaAnyarMasuk" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":persimpangan4Sundai_4" to="suldamMasuk" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":persimpangan4Sundai_5" to="suldamKayuTangiMasuk" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":persimpangan4Sundai_6" to="sundaiMasuk" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":persimpangan4Sundai_7" to="banuaAnyarMasuk" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":persimpangan4Sundai_8" to="suldamMasuk" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":persimpangan4Sundai_9" to="suldamKayuTangiMasuk" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":persimpangan4Sundai_10" to="sundaiMasuk" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":persimpangan4Sundai_11" to="banuaAnyarMasuk" fromLane="0" toLane="0" dir="r" state="M"/>
+
+</net>
